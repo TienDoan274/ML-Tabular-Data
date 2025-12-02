@@ -1,4 +1,4 @@
-This repository is a collection of exercises and mini‑projects from several courses, all centered around **data analysis and machine learning on tabular data**.  
+#### This repository is a collection of exercises and mini‑projects from several courses, all centered around data analysis and machine learning on tabular data.  
 Below is a summary of the main knowledge and skills learned in each courset.
 
 ### 1. Machine Learning
@@ -9,11 +9,9 @@ Below is a summary of the main knowledge and skills learned in each courset.
 - **Score prediction models**: Formulate regression tasks for different score types (quiz, lab, final exam, etc.), train LightGBM models with K‑fold cross‑validation, and evaluate performance using RMSE.  
 - **Model scaling and variants**: Compare models trained on raw features vs. scaled features (e.g., MinMaxScaler), and study how scaling impacts training stability and error.  
 - **Advanced tuning and ensembles**: Use Optuna to tune hyperparameters for LightGBM, XGBoost, and CatBoost, then combine them into weighted ensembles to improve prediction accuracy and robustness.  
-- **Submission and deployment logic**: Generate predictions for students without known scores, clip predictions to valid score ranges, and export submission files in the required format (CSV).  
+
 
 ### 2. Python Programming for Machine Learning
-
-
 
 - **1. Data Preprocessing**: Clean and prepare tabular datasets (handle missing values/outliers, encode categories, scale features) and split data into training and test sets.  
 - **2. Univariate Analysis**: Understand individual features through basic statistics and simple visualizations, and see how single variables relate to the target.  
@@ -26,8 +24,6 @@ Below is a summary of the main knowledge and skills learned in each courset.
 - **Course report**: Reflect on the end‑to‑end workflow: from raw data to a trained, evaluated model on tabular datasets.  
 
 ### 3. Math for Computer Science
-
-The `Math for Computer Science` folder connects mathematical concepts with data analysis and machine learning through practical notebooks.
 
 - **Exploratory Data Analysis**: Use basic statistics and plots to understand datasets and practice thinking about data from a mathematical point of view.  
 - **Regression on Boston Housing**: Build simple regression models on the Boston Housing dataset and connect model outputs to real‑world variables (e.g., house prices).  

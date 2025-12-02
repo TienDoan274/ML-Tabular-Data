@@ -5,7 +5,7 @@
 
 * Có nhiều cách để trực quan hóa dữ liệu như scatter plot để xem mối quan hệ giữa các biến, histogram để xem phân phối của dữ liệu, hay pair plot để xem tất cả các mối quan hệ cùng lúc. Những biểu đồ này giúp ta phát hiện các mối liên hệ hay sự tương quan giữa các đặc trưng với nhau, qua đó hiểu rõ dữ liệu hơn.
 
-*Sau khi phân tích dữ liệu, ta thử build mô hình Decision Tree để phân loại các loài chim cánh cụt. Một điều quan trọng là phải chia dữ liệu thành tập train và tập test. Tập train dùng để huấn luyện mô hình, còn tập test dùng để đánh giá xem mô hình có hoạt động tốt trên dữ liệu mới hay không. 
+* Sau khi phân tích dữ liệu, ta thử build mô hình Decision Tree để phân loại các loài chim cánh cụt. Một điều quan trọng là phải chia dữ liệu thành tập train và tập test. Tập train dùng để huấn luyện mô hình, còn tập test dùng để đánh giá xem mô hình có hoạt động tốt trên dữ liệu mới hay không. 
 
 Khi thử nghiệm với tham số max_depth của Decision Tree, ta có thể thấy 1 hiện tượng khá thú vị và phổ biến trong ML đó là overfitting(khi model học quá kỹ tập train và không còn dự đoán chuẩn trên dữ liệu mới). Khi max_depth tăng từ 1 đến 4, độ chính xác trên cả tập train và test đều tăng lên. Nhưng khi max_depth tiếp tục tăng quá 4, độ chính xác trên tập train vẫn tăng (thậm chí đạt 100%) nhưng độ chính xác trên tập test lại bắt đầu giảm. Ở đây tập test có thể được xem tương tự như một tập validation, ta có thể thử nghiệm train với nhiều bộ số khác nhau và sử dụng phương pháp đạt độ chính xác cao nhất trên tập validation này.
 ## 2. Linear Regression với bộ dữ liệu Boston Housing
